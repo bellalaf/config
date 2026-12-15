@@ -1,11 +1,14 @@
 [user]
-	email = bella.lafrenais@postcodelottery.co.uk
+	email = <email>
+	name = <name>
+
 [alias]
 	co = checkout
 	br = branch
+	cob = checkout -b
 	ci = commit
 	st = status
 	last = log -1 HEAD
 	cim = commit -m
+	hr = reset --hard @{u}
 	puoh = push -u origin HEAD
-	cob = checkout -b
